@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+Khushu/
+venv/
+env/
+
+# Environment / secrets
+.env
+
+# Database
+models/
+
+# Recorded audio (transient files)
+recordings/*.wav
+
+# Whisper model cache
+~/.cache/huggingface/
+faster_whisper_models/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+logs/
