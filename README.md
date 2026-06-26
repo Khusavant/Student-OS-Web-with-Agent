@@ -98,3 +98,4 @@ Make sure the Supabase database is configured and your schemas (`schema.sql`, `s
 - **Agent Reminders & Memory**: Save reminders from either the Web App input box or by saying *"Hey Jarvis, remind me..."*. The reminders sync automatically between the database and local system voice/audio prompts.
 - **Smart System Tools**: The Voice Agent handles local desktop commands like system volume adjustments, application launchers, clipboard sharing, and taking screenshots.
 - **Interactive Flashcards & RAG**: Upload a lecture note (PDF) in the dashboard. The agent will parse, chunk, summarize it, and generate flashcards. You can then query the note's content via Voice Agent RAG (*"Ask my notes about..."*) or review it in Web Quiz Mode.
+# Student-OS-Web-with-Agent
